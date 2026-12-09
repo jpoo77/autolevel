@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autolevel",
+  "version": "${version}",
+  "name": "AutoLevel",
+  "description": "Tus Pokémon de Cobblemon ganan experiencia solos con el tiempo.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.autolevel.AutoLevelMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.7.0"
+  }
+}
