@@ -6,6 +6,7 @@
   "description": "Tus Pokémon de Cobblemon ganan experiencia solos con el tiempo.",
   "authors": ["Tu nombre"],
   "license": "MIT",
+  "icon": "assets/autolevel/icon.png",
   "environment": "*",
   "entrypoints": { "main": ["com.autolevel.AutoLevelMod"] },
   "depends": {
